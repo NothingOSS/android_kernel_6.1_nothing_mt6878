@@ -17,6 +17,9 @@
 5. OS 4.1 (Galaxian-B4.1-260819-1839)
   - No update
 
+6. OS 4.1 (Galaxian-B4.1-261029-1756)
+  - No Update
+
 
 # How do I submit patches to Android Common Kernels
 
