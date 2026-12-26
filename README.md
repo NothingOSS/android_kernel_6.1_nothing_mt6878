@@ -20,6 +20,9 @@
 6. OS 4.1 (Tetris-B4.1-260928-1140)
   - No update
 
+7. OS 4.1 (Tetris-B4.1-261028-1606)
+  - No update
+
 
 # How do I submit patches to Android Common Kernels
 
